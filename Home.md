@@ -27,6 +27,7 @@ genppi-lowidentity -aadifflimit 3 -aacheckminlimit 18  -dir pair/
 We also ran the analysis of the 224 genomes. 
 
 ```bash
-genppi -expt dynamic -ws 20 -ppcomplete -ppdifftolerated 1 -ppaadifflimit 1 -aadifflimit 0 -aacheckminlimit 18 -dir full/
+genppi -expt dynamic -ws 20 -ppcomplete -ppdifftolerated 1 -ppaadifflimit 1 \ 
+                   -aadifflimit 0 -aacheckminlimit 18 -dir full/
 ```
 To create the final interaction network we mixed the interaction networks of the target genome from both folders, "pair" and "full". It gives us a decent degree distribution.
