@@ -35,3 +35,4 @@ genppi -expt dynamic -ws 20 -ppcomplete -ppdifftolerated 1 -ppaadifflimit 1 \
                    -aadifflimit 0 -aacheckminlimit 18 -dir full/
 ```
 To create the final interaction network we mixed the interaction networks of the target genome from both folders, "pair" and "full". It gives us a decent degree distribution.
+![Degree Distribution](https://github.com/santosardr/genppi/raw/ec8e968d82337a535b5b8680c13ac3fe9e6ff9e8/doc/degree-distribution.png)
