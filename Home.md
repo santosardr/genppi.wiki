@@ -34,6 +34,6 @@ We also ran the analysis of the 224 genomes.
 genppi -expt dynamic -ws 20 -ppcomplete -ppdifftolerated 1 -ppaadifflimit 1\ 
                    -aadifflimit 0 -aacheckminlimit 18 -dir full/
 ```
-To create a final interaction network, we blended the interaction networks of our target genome from both folders (pair and full), resulting in a degree distribution not biased. There were about 12 thousand out of 112 thousand edges in common between both webs. However, GEPHI joined them, summing the weights.
+To create a final interaction network, we blended the interaction networks of our target genome from both folders (pair and full), resulting in a not biased degree distribution. There were about 12 thousand out of 112 thousand edges in common between both webs. However, GEPHI joined them, summing the weights.
 
 ![Degree Distribution](https://github.com/santosardr/genppi/raw/ec8e968d82337a535b5b8680c13ac3fe9e6ff9e8/doc/degree-distribution.png)
