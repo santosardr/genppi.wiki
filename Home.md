@@ -1,7 +1,7 @@
 Welcome to the genppi wiki!
 
 # Source code
-As promised, considering we finally publish the article, we are about to open-source genppi's code. The current version has Portuguese-Br comments. We are translating the source code comments to English. Please, wait for a little more.
+As promised, considering we finally publish the article, we open-sourced genppi's code.
 
 # Predicting for low amino acid identity proteins
 Our software poses challenges even for ourselves, the creators. There is no manual about how to accomplish a perfect interaction network. I needed to generate an interaction network comprising 224 genomes of the Desulfobacterales Order. We were not able to create a trustable network, a network with an unbiased degree distribution, using the GENPPI default parameters. The GENPPI compiled versions are limited to the parameters -aadifflimit 0 -aacheckminlimit 18. However, we must relax the amino acid identity with -aadifflimit 3 to create interactions among the alpha, beta, and gamma Coenzyme-B sulfoethylthiotransferase subunits. The only way to achieve such a task is by modifying the code from:
