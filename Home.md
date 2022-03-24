@@ -45,6 +45,7 @@ The GENPPI algorithm provides us predictions about conserved genetic neighborhoo
 for file in *.faa; do awk 'BEGIN{previous=0;errors=0;} />/{ current=gensub(/>([A-Za-z]+)([0-9]+)\.[0-9]/, "\\2","g",$0); if(previous>current){errors++;}; previous=current;}END{printf "SORTING ERRORS %d in %s\n", errors, FILENAME;}' $file; done
 ```
 The regular expression in this script tries to find out locus tag in this format: 
+```text
 >AID41434.1
 >AID41435.1
 >AID41436.1
@@ -52,6 +53,7 @@ The regular expression in this script tries to find out locus tag in this format
 >AID41438.1
 >AID41439.1
 >AID41440.1
+```
 ...
 However, for a set of in-house genomes, it's possible that such an order in protein identification is not preserved. In this case, I recommend splitting multifasta files and rejoining them in another file. The idea is to let the operational system sort the files for us. For instance, one can use my "splitfasta.c" code present in the src folder of this Github repository. Another possibility is the "seqretsplit" from the EMBOSS package. After splitting sequences into separate files within a folder, combine those again. Here I used the Linux OS program cat for the job.
 cat genome_sequences/* > genome_monotonic_ordered.
