@@ -38,7 +38,7 @@ To create a final interaction network, we blended the interaction networks of ou
 
 ![Degree Distribution](https://github.com/santosardr/genppi/raw/ec8e968d82337a535b5b8680c13ac3fe9e6ff9e8/doc/degree-distribution.png)
 
-#Protein files are not ordered like in chromosomes
+# Protein files are not ordered like in chromosomes
 
 The GENPPI algorithm provides us predictions about conserved genetic neighborhoods considering proteins sequences ordered in FASTA files just like they are arranged in chromosomes. In general, monotonic order for the locus_tag is expected for protein files downloaded from the NCBI. I use to check the genomes I intend to analyze with GENPPI with this bash script:
 ```bash
