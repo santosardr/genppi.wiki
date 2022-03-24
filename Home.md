@@ -56,7 +56,8 @@ The regular expression in this script tries to find out locus tag in this format
 ...
 ```
 However, for a set of in-house genomes, it's possible that such an order in protein identification is not preserved. In this case, I recommend splitting multifasta files and rejoining them in another file. The idea is to let the operational system sort the files for us. For instance, one can use my "splitfasta.c" code present in the src folder of this Github repository. Another possibility is the "seqretsplit" from the EMBOSS package. After splitting sequences into separate files within a folder, combine those again. Here I used the Linux OS program cat for the job.
+```bash
 cat genome_sequences/* > genome_monotonic_ordered.
-
+```
 Cheers,
 Anderson Santos
